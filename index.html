@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sergio Infantes Ramos · Redes y Sistemas</title>
+<meta name="description" content="Portfolio de Sergio Infantes Ramos, estudiante de ASIR DUAL en Madrid. Proyectos de redes con Cisco, administración de sistemas Linux y desarrollo web.">
+<meta name="author" content="Sergio Infantes Ramos">
+<meta property="og:title" content="Sergio Infantes Ramos · Redes y Sistemas">
+<meta property="og:description" content="Proyectos de redes, sistemas y web de un estudiante de ASIR DUAL en Madrid.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://seergiio13.github.io/">
+<meta name="theme-color" content="#0b2a4a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b2a4a'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='28' fill='%23fff' text-anchor='middle'%3ESI%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1620);--ink:light-dark(#10202c,#e8eef2);--mute:light-dark(#4a5a66,#a9b7c1);--soft:light-dark(#eaf1f5,#122433);--line:light-dark(#d4dee5,#22384a);--brand:#0f3b5f;--accent:#ff6b4a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.1;margin:0}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:24px}
+a{color:inherit}
+.band{padding-block:clamp(40px,6vw,80px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+pre{overflow-x:auto}code{overflow-wrap:anywhere}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--brand);color:#fff;padding:0 max(5vw,16px);border-bottom:1px solid #ffffff22}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;flex-wrap:wrap}
+nav b{font-family:Sora,sans-serif;font-size:18px}
+nav div{display:flex;gap:4px;overflow-x:auto}
+nav div a{text-decoration:none;padding:10px 12px;border-radius:8px;font-size:15px;flex:none}
+nav div a:hover,nav div a:focus-visible{background:#ffffff1f;outline:none}
+</style>
+<nav>
+  <div class="wrap">
+    <b>Sergio Infantes</b>
+    <div>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#formacion">Formación</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+  </div>
+</nav>
+
+<style>
+.hero{background:var(--brand);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(36px,5.5vw,56px);margin:10px 0 18px}
+.hero p{font-size:18px;color:#d5e3ee;max-width:34ch;margin:0 0 28px}
+.tag{display:inline-block;background:#ffffff1a;border:1px solid #ffffff33;border-radius:99px;padding:6px 14px;font-size:14px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:10px;font-weight:600;text-decoration:none}
+.btn.p{background:var(--accent);color:#1a0d08}
+.btn.s{border:1.5px solid #ffffff66}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.hero svg{width:100%;height:auto;display:block}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero svg{max-width:520px;margin:0 auto}}
+</style>
+<header class="hero band">
+  <div class="wrap">
+    <div>
+      <span class="tag">1º ASIR DUAL · Digitech FP Madrid</span>
+      <h1>Sergio Infantes Ramos</h1>
+      <p>Estudiante de Administración de Sistemas Informáticos en Red. Me gusta montar redes, configurar servidores y entender cómo funciona todo por dentro.</p>
+      <div class="btns">
+        <a class="btn p" href="#proyectos">Ver proyectos</a>
+        <a class="btn s" href="#contacto">Contactar</a>
+      </div>
+    </div>
+    <svg viewBox="0 0 520 400" role="img" aria-label="Ilustración de una red con router, switch, servidor, punto de acceso inalámbrico y equipos">
+      <defs>
+        <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a6fa0"/><stop offset="1" stop-color="#174d75"/></linearGradient>
+        <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9f1f7"/><stop offset="1" stop-color="#bfd3e2"/></linearGradient>
+      </defs>
+      <circle cx="260" cy="200" r="190" fill="#ffffff0d"/>
+      <circle cx="260" cy="200" r="130" fill="#ffffff0a"/>
+      <g stroke="#8fc3e8" stroke-width="3" fill="none" stroke-linecap="round">
+        <path d="M260 92 V160"/>
+        <path d="M260 196 L120 262"/><path d="M260 196 L260 270"/><path d="M260 196 L400 262"/>
+        <path d="M120 300 L80 340"/><path d="M120 300 L160 340"/>
+      </g>
+      <g stroke="#ff6b4a" stroke-width="3" fill="none" stroke-linecap="round">
+        <path d="M418 236 a22 22 0 0 1 22 -22"/><path d="M410 228 a36 36 0 0 1 38 -36"/><path d="M402 220 a50 50 0 0 1 54 -50"/>
+      </g>
+      <ellipse cx="262" cy="104" rx="62" ry="8" fill="#00000033"/>
+      <rect x="205" y="52" width="110" height="46" rx="12" fill="url(#g1)"/>
+      <rect x="205" y="52" width="110" height="10" rx="5" fill="#ffffff26"/>
+      <g fill="#ff6b4a"><circle cx="225" cy="80" r="4"/><circle cx="240" cy="80" r="4"/></g>
+      <g fill="#9fe0b8"><circle cx="255" cy="80" r="4"/><circle cx="270" cy="80" r="4"/></g>
+      <text x="260" y="40" fill="#d5e3ee" font-size="14" text-anchor="middle" font-family="Inter,sans-serif">Router</text>
+      <ellipse cx="262" cy="202" rx="78" ry="7" fill="#00000033"/>
+      <rect x="190" y="160" width="140" height="36" rx="8" fill="url(#g2)"/>
+      <g fill="#174d75"><rect x="202" y="172" width="12" height="12" rx="2"/><rect x="220" y="172" width="12" height="12" rx="2"/><rect x="238" y="172" width="12" height="12" rx="2"/><rect x="256" y="172" width="12" height="12" rx="2"/><rect x="274" y="172" width="12" height="12" rx="2"/><rect x="292" y="172" width="12" height="12" rx="2"/></g>
+      <circle cx="316" cy="178" r="4" fill="#9fe0b8"/>
+      <text x="346" y="183" fill="#d5e3ee" font-size="14" font-family="Inter,sans-serif">Switch</text>
+      <ellipse cx="122" cy="306" rx="36" ry="6" fill="#00000033"/>
+      <rect x="92" y="226" width="58" height="76" rx="8" fill="url(#g2)"/>
+      <g fill="#174d75"><rect x="100" y="236" width="42" height="9" rx="3"/><rect x="100" y="252" width="42" height="9" rx="3"/><rect x="100" y="268" width="42" height="9" rx="3"/></g>
+      <circle cx="136" cy="290" r="3.5" fill="#9fe0b8"/>
+      <text x="40" y="232" fill="#d5e3ee" font-size="14" font-family="Inter,sans-serif">Servidor</text>
+      <text x="40" y="250" fill="#8fc3e8" font-size="13" font-family="Inter,sans-serif">DHCP DNS</text>
+      <text x="40" y="266" fill="#8fc3e8" font-size="13" font-family="Inter,sans-serif">RADIUS</text>
+      <ellipse cx="262" cy="312" rx="40" ry="6" fill="#00000033"/>
+      <rect x="226" y="270" width="72" height="46" rx="6" fill="url(#g2)"/>
+      <rect x="232" y="276" width="60" height="32" rx="3" fill="#174d75"/>
+      <rect x="250" y="316" width="24" height="8" fill="#bfd3e2"/>
+      <ellipse cx="402" cy="268" rx="34" ry="6" fill="#00000033"/>
+      <rect x="374" y="240" width="56" height="24" rx="12" fill="url(#g2)"/>
+      <circle cx="388" cy="252" r="3.5" fill="#9fe0b8"/>
+      <text x="402" y="292" fill="#d5e3ee" font-size="14" text-anchor="middle" font-family="Inter,sans-serif">Wifi WPA2</text>
+      <g>
+        <rect x="56" y="336" width="48" height="32" rx="4" fill="url(#g2)"/><rect x="61" y="341" width="38" height="22" rx="2" fill="#174d75"/>
+        <rect x="136" y="336" width="48" height="32" rx="4" fill="url(#g2)"/><rect x="141" y="341" width="38" height="22" rx="2" fill="#174d75"/>
+      </g>
+      <g>
+        <rect x="440" y="318" width="34" height="30" rx="5" fill="#ff6b4a"/>
+        <rect x="447" y="326" width="20" height="6" rx="2" fill="#1a0d08"/>
+        <text x="457" y="368" fill="#d5e3ee" font-size="13" text-anchor="middle" font-family="Inter,sans-serif">IoT</text>
+      </g>
+    </svg>
+  </div>
+</header>
+
+<style>
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(24px,4vw,56px)}
+.about p{font-size:17px;margin:0 0 14px;max-width:62ch}
+.facts{display:grid;gap:12px;align-content:start}
+.fact{background:var(--soft);border-radius:14px;padding:18px 20px}
+.fact b{display:block;font-family:Sora,sans-serif;font-size:20px}
+.fact span{color:var(--mute);font-size:15px}
+@media(max-width:820px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="about band" id="sobre-mi">
+  <div class="wrap">
+    <div>
+      <h2>Sobre mí</h2>
+      <div class="facts">
+        <div class="fact"><b>Madrid</b><span>Donde vivo y estudio</span></div>
+        <div class="fact"><b>FP DUAL</b><span>Formación en el centro y en empresa</span></div>
+      </div>
+    </div>
+    <div>
+      <p>Estoy estudiando el primer curso del ciclo de Grado Superior en Administración de Sistemas Informáticos en Red en Digitech FP. Lo que más me engancha es la parte de redes: diseñar una red, ver que los equipos cogen IP por DHCP y que todo se comunica bien.</p>
+      <p>Aprendo practicando. Antes de cada examen monto simulacros completos en casa hasta que me salen sin mirar los apuntes, y eso es lo que quiero llevar a la empresa: ganas de aprender y de resolver problemas reales.</p>
+      <p>Busco empresa para hacer mis prácticas DUAL en administración de sistemas, redes o soporte técnico.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.projects{background:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.cover{height:120px;display:flex;align-items:flex-end;padding:18px 24px;color:#fff;font:700 26px/1 Sora,sans-serif}
+.body{padding:22px 24px 24px;display:flex;flex-direction:column;gap:12px;flex:1}
+.body h3{font-size:21px}
+.body p{margin:0;color:var(--mute)}
+.pages{display:flex;flex-wrap:wrap;gap:6px}
+.pages span{font-size:13px;border:1px solid var(--line);border-radius:6px;padding:3px 8px;color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;background:var(--soft);border-radius:99px;padding:4px 10px;font-weight:600}
+.acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:8px}
+.acts a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;font-weight:600;text-decoration:none;font-size:15px}
+.acts .p{background:var(--brand);color:#fff}
+.acts .s{border:1.5px solid var(--line)}
+.acts a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.area{font-size:14px;font-weight:600;color:var(--accent)}
+</style>
+<section class="projects band" id="proyectos">
+  <div class="wrap">
+    <h2>Proyectos</h2>
+    <div class="grid" id="lista"></div>
+  </div>
+</section>
+
+<style>
+.skills .grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.skill{border-top:3px solid var(--brand);padding-top:16px}
+:root[data-theme=dark] .skill{border-color:#8fc3e8}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .skill{border-color:#8fc3e8}}
+.skill h3{font-size:19px;margin-bottom:10px}
+.skill ul{margin:0;padding-left:20px;color:var(--mute)}
+</style>
+<section class="skills band" id="habilidades">
+  <div class="wrap">
+    <h2>Habilidades</h2>
+    <div class="grid" id="skills"></div>
+  </div>
+</section>
+
+<style>
+.edu{background:var(--soft)}
+.step{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr);gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}
+.step b{font-family:Sora,sans-serif;font-size:19px;display:block}
+.step span{color:var(--mute)}
+.when{font-weight:600;color:var(--accent)}
+@media(max-width:600px){.step{grid-template-columns:minmax(0,1fr);gap:4px}}
+</style>
+<section class="edu band" id="formacion">
+  <div class="wrap">
+    <h2>Formación</h2>
+    <div class="step">
+      <div class="when">Curso 2026-2027</div>
+      <div><b>CFGS Administración de Sistemas Informáticos en Red, DUAL</b><span>Digitech FP, Madrid. Primer curso en marcha.</span></div>
+    </div>
+    <div class="step">
+      <div class="when">Módulos de 1º</div>
+      <div><span>Implantación de sistemas operativos · Planificación y administración de redes · Fundamentos de hardware · Gestión de bases de datos · Lenguajes de marcas · Fundamentos de programación · Inglés técnico · Itinerario personal para la empleabilidad</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--brand);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center}
+.contact p{color:#d5e3ee;font-size:17px;margin:0;max-width:44ch}
+.links{display:grid;gap:12px}
+.links a{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center;min-height:56px;padding:12px 20px;border-radius:12px;background:#ffffff14;border:1px solid #ffffff2e;text-decoration:none}
+.links a:hover,.links a:focus-visible{background:#ffffff26;outline:none}
+.links small{color:#8fc3e8;font-size:14px}
+footer{padding:22px max(5vw,16px);text-align:center;font-size:14px;color:var(--mute)}
+@media(max-width:820px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="contact band" id="contacto">
+  <div class="wrap">
+    <div>
+      <h2>Contacto</h2>
+      <p>Si buscas un alumno de prácticas con ganas de aprender sistemas y redes, escríbeme.</p>
+    </div>
+    <div class="links">
+      <a href="mailto:sergioinfaram@gmail.com">Correo <small>sergioinfaram@gmail.com</small></a>
+      <a href="https://www.linkedin.com/in/sergioinfantesramos/">LinkedIn <small>sergioinfantesramos</small></a>
+      <a href="https://github.com/seergiio13">GitHub <small>seergiio13</small></a>
+    </div>
+  </div>
+</section>
+<footer>© 2026 Sergio Infantes Ramos</footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const proyectos=[
+ {t:'Red empresarial TecnoMadrid',area:'Redes',n:'tecnologías',bg:'linear-gradient(135deg,#0b2a4a,#1b75bc)',d:'Red de una pyme ficticia diseñada y configurada en Cisco Packet Tracer, con sede central en Madrid, sucursal en Toledo y salida a Internet. Incluye wifi empresarial, un CPD con control de acceso por tarjeta y seguridad en routers y switches.',pg:['9 VLANs','Router-on-a-stick','OSPF','NAT','DHCP relay','DNS, web y correo','WPA2-Enterprise y RADIUS','ACLs','SSH','Port-security','IoT y RFID'],c:['Cisco Packet Tracer','Cisco IOS','Redes'],code:'https://github.com/seergiio13/RedPymeTecnoMadrid'},
+ {t:'LinuxAdminTool',area:'Sistemas',n:'menús',bg:'linear-gradient(135deg,#0d1117,#1f6f43)',d:'Script en Bash para administrar Linux desde un menú en la terminal. Gestiona ficheros, directorios, permisos y usuarios, con colores, confirmaciones antes de borrar y un registro de cada acción.',pg:['Comandos básicos','Ficheros','Directorios','Permisos','Usuarios','Calculadora','Registro'],c:['Bash','Linux','chmod','useradd'],code:'https://github.com/seergiio13/LinuxAdminTool'},
+ {t:'Ondax Performance Studio',area:'Desarrollo web',bg:'linear-gradient(135deg,#1b1b1b,#b3261e)',d:'Web multipágina sobre preparación física basada en la ciencia para deportes de contacto como el boxeo y el muay thai. Dirigida a luchadores, atletas y practicantes.',pg:['Qué es','Disciplinas','Fuerza','Potencia','Pliometría','Resistencia','Movilidad','Core','Cuello','Tendones','Prevención','Fisiología','Biomecánica','Rutinas','Contacto'],c:['HTML','CSS','XML','GitHub Pages'],web:'https://seergiio13.github.io/OndaxLab/',code:'https://github.com/seergiio13/OndaxLab'},
+ {t:'Perfumista',area:'Desarrollo web',bg:'linear-gradient(135deg,#3b2417,#c7934a)',d:'Web sobre el mundo de la perfumería, con catálogo por categorías, perfumistas famosos, familias olfativas y un diccionario de notas.',pg:['Inicio','Perfumería nicho','Diseñador','Árabe','Perfumistas','Familias olfativas','Diccionario','Consejos','Sobre nosotros','Contacto'],c:['HTML','CSS','Sitemap XML','GitHub Pages'],web:'https://seergiio13.github.io/Perfumista/',code:'https://github.com/seergiio13/Perfumista'}
+];
+document.getElementById('lista').innerHTML=proyectos.map(p=>`
+ <article class="card">
+  <div class="cover" style="background:${p.bg}">${esc(p.t)}</div>
+  <div class="body">
+   <span class="area">${esc(p.area)} · ${p.pg.length} ${p.n||'secciones'}</span>
+   <p>${esc(p.d)}</p>
+   <div class="pages">${p.pg.map(x=>`<span>${esc(x)}</span>`).join('')}</div>
+   <div class="chips">${p.c.map(x=>`<span>${esc(x)}</span>`).join('')}</div>
+   <div class="acts">${p.web?`<a class="p" href="${p.web}">Ver web</a>`:''}<a class="${p.web?'s':'p'}" href="${p.code}">Ver código</a></div>
+  </div>
+ </article>`).join('');
+const skills=[
+ {t:'Redes',l:['Direccionamiento IP y subredes','VLANs, trunks y router-on-a-stick','OSPF, rutas estáticas y NAT','ACLs, SSH y port-security','DHCP, DNS, web y correo','Wifi WPA2-Enterprise y RADIUS']},
+ {t:'Sistemas',l:['Linux: terminal, usuarios y permisos','Scripts en Bash','Instalación de sistemas operativos','Máquinas virtuales con VMware y VirtualBox','Montaje y diagnóstico de hardware']},
+ {t:'Programación y datos',l:['Python básico','SQL y bases de datos','HTML y CSS']},
+ {t:'Idiomas',l:['Español nativo','Inglés técnico']}
+];
+document.getElementById('skills').innerHTML=skills.map(s=>`<div class="skill"><h3>${esc(s.t)}</h3><ul>${s.l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
+}
+</script>
+</body>
+</html>
