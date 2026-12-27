@@ -204,6 +204,11 @@ nav div a:hover,nav div a:focus-visible{background:#ffffff1f;outline:none}
 .step span{color:var(--mute)}
 .when{font-weight:600;color:var(--accent)}
 @media(max-width:600px){.step{grid-template-columns:minmax(0,1fr);gap:4px}}
+.mods{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:24px}
+.mod{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.mod b{font-family:Sora,sans-serif;font-size:17px;display:block;margin-bottom:10px}
+.mod div{display:flex;flex-wrap:wrap;gap:6px}
+.mod span{font-size:13px;background:var(--soft);border-radius:6px;padding:3px 8px;color:var(--mute)}
 </style>
 <section class="edu band" id="formacion">
   <div class="wrap">
@@ -214,8 +219,9 @@ nav div a:hover,nav div a:focus-visible{background:#ffffff1f;outline:none}
     </div>
     <div class="step">
       <div class="when">Módulos de 1º</div>
-      <div><span>Implantación de sistemas operativos · Planificación y administración de redes · Fundamentos de hardware · Gestión de bases de datos · Lenguajes de marcas · Fundamentos de programación · Inglés técnico · Itinerario personal para la empleabilidad</span></div>
+      <div><span>Lo que estoy trabajando en cada asignatura del primer curso.</span></div>
     </div>
+    <div class="mods" id="mods"></div>
   </div>
 </section>
 
@@ -266,11 +272,25 @@ document.getElementById('lista').innerHTML=proyectos.map(p=>`
   </div>
  </article>`).join('');
 const skills=[
- {t:'Redes',l:['Direccionamiento IP y subredes','VLANs, trunks y router-on-a-stick','OSPF, rutas estáticas y NAT','ACLs, SSH y port-security','DHCP, DNS, web y correo','Wifi WPA2-Enterprise y RADIUS']},
- {t:'Sistemas',l:['Linux: terminal, usuarios y permisos','Scripts en Bash','Instalación de sistemas operativos','Máquinas virtuales con VMware y VirtualBox','Montaje y diagnóstico de hardware']},
- {t:'Programación y datos',l:['Python básico','SQL y bases de datos','HTML y CSS']},
- {t:'Idiomas',l:['Español nativo','Inglés técnico']}
+ {t:'Redes',l:['Subnetting y VLSM en IPv4 e IPv6','Sumarización de rutas','VLANs, trunks y router-on-a-stick','Enrutamiento estático, RIP y OSPF','NAT, ACLs, SSH y port-security','DHCP, DNS, web y correo','Wifi WPA2-Enterprise con RADIUS e IoT']},
+ {t:'Sistemas',l:['Linux: terminal, usuarios y permisos','Scripts en Bash','Comandos de Windows CMD','RAID y gestión de volúmenes','Virtualización y arranque dual','Planificación de procesos: FCFS, SJF, SRTN y RR']},
+ {t:'Bases de datos',l:['Modelo entidad relación y extendido','Paso a modelo relacional','Normalización','SQL básico','Diagramas con draw.io']},
+ {t:'Programación',l:['Pseudocódigo con PSeInt','Python: condicionales, bucles y listas','Depuración de programas sencillos']},
+ {t:'Desarrollo web',l:['HTML semántico, tablas y formularios','CSS: cajas, posicionamiento y Flexbox','Pseudoclases y menú responsive','XML y sitemaps','Publicación con GitHub Pages']},
+ {t:'Hardware',l:['Componentes del PC','CPU y memorias','Montaje y diagnóstico de equipos']},
+ {t:'Idiomas y empleo',l:['Español nativo','Inglés técnico: CV, cover letter y perfil profesional','Contratos, convenios y nóminas']}
 ];
+const modulos=[
+ {t:'Planificación y administración de redes',k:['Subnetting y VLSM','IPv6 y sumarización','VLANs','Rutas estáticas','RIP y OSPF','Servidores en Packet Tracer','Inalámbricas con AAA','IoT']},
+ {t:'Implantación de sistemas operativos',k:['Tipos de sistemas operativos','FCFS, SJF, SRTN y RR','Comandos CMD','RAID y volúmenes','Virtualización','Arranque dual','Malware']},
+ {t:'Gestión de bases de datos',k:['Modelo E/R','E/R extendido','Modelo relacional','Normalización','draw.io']},
+ {t:'Lenguajes de marcas',k:['HTML','Tablas y listas','Wireframes','CSS','Modelo de cajas','Flexbox','Pseudoclases','Menú hamburguesa']},
+ {t:'Fundamentos de programación',k:['PSeInt','Python','Condicionales','Bucles','Bucles anidados','Arreglos']},
+ {t:'Fundamentos de hardware',k:['Componentes','CPU','Memorias','Montaje']},
+ {t:'Inglés técnico',k:['Professional profile','CV','Cover letter','Speaking']},
+ {t:'Itinerario para la empleabilidad',k:['Contratos','Convenio colectivo','Nóminas']}
+];
+document.getElementById('mods').innerHTML=modulos.map(m=>`<div class="mod"><b>${esc(m.t)}</b><div>${m.k.map(x=>`<span>${esc(x)}</span>`).join('')}</div></div>`).join('');
 document.getElementById('skills').innerHTML=skills.map(s=>`<div class="skill"><h3>${esc(s.t)}</h3><ul>${s.l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
 }
 </script>
